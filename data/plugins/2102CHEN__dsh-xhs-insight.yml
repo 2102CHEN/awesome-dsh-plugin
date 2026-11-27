@@ -1,0 +1,6 @@
+url: https://github.com/2102CHEN/dsh-xhs-insight
+name: 2102CHEN/dsh-xhs-insight
+category: tools
+description:
+  en: Reads your own Xiaohongshu bookmarks through your logged-in Chrome, filters them by keyword, and analyses the corpus with the DSH model or a tool-using child agent. Data stays on this machine.
+  zh: 用自己已登录的 Chrome 读取小红书收藏（标题、正文、点赞、评论），按关键词筛选后交给 DSH 模型或带工具的子会话分析，数据只存在本机。
